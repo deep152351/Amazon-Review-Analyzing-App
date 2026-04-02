@@ -30,7 +30,7 @@ https://www.amazon.in/Leos-Fitness-Shoes-Waterproof-Activities/dp/B0DBVKLBYD/?_e
 ---
 ## Video Demonstration 
 
-[https://drive.google.com/drive/folders/1_e2G-z11WBlBdFQFon876efuADNxcf8Y?usp=sharing](URL)
+[Demo:](https://drive.google.com/drive/folders/1_e2G-z11WBlBdFQFon876efuADNxcf8Y?usp=sharing)
 
 ## Project Structure
 
