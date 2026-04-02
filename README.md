@@ -28,6 +28,9 @@ Use the following Amazon product link for testing:
 https://www.amazon.in/Leos-Fitness-Shoes-Waterproof-Activities/dp/B0DBVKLBYD/?_encoding=UTF8&pd_rd_w=u9Ra6&content-id=amzn1.sym.1cde463e-0316-4b4b-a52e-a6bd52339fb2&pf_rd_p=1cde463e-0316-4b4b-a52e-a6bd52339fb2&pf_rd_r=C9T075RQK5PXHGR2E2V9&pd_rd_wg=UEh7C&pd_rd_r=5a6eb981-b103-499f-b467-d364d3f0f452&ref_=pd_hp_d_atf_dealz_cs&th=1&psc=1
 
 ---
+## Video Demonstration 
+
+[https://drive.google.com/drive/folders/1_e2G-z11WBlBdFQFon876efuADNxcf8Y?usp=sharing](URL)
 
 ## Project Structure
 
